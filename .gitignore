@@ -1,0 +1,10 @@
+__pycache__/
+
+/example.mp4
+/jellyfish.py
+/jellyfish.png
+/octopus.png
+/octopus-wallpaper*.mp4
+
+*.partial
+*.partial.mp4
